@@ -5,8 +5,8 @@ class Solution:
         l_arr = [0] * n #[0,0,0,0]
         r_arr = [0] * n #[0,0,0,0]
 
-        l_arr[0] = 1  #[1,0,0,0]
-        r_arr[-1] = 1 #[0,0,0,1]
+        #l_arr[0] = 1  #[1,0,0,0]
+        #r_arr[-1] = 1 #[0,0,0,1]
 
         l_current_product = 1
         r_current_product = 1
